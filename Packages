@@ -286,6 +286,27 @@ Sponsor: Axs
 Sileodepiction: https://axs66.github.io/repo/sileodepiction/aria/js.json
 Icon: https://axs66.github.io/repo/icon/Aria.png
 
+Package: com.axs.carwidget
+Architecture: iphoneos-arm64
+Version: 1.0.5
+Section: Addons
+Maintainer: Axs
+Installed-Size: 401
+Depends: firmware (>= 14.0)
+Filename: debs/com.axs.carwidget_1.0.5_iphoneos-arm64.deb
+Size: 67006
+MD5sum: 8511df550de86658373e1e35565b85a6
+SHA1: eb217ce34a0596188df116d3687eaa78f5856760
+SHA256: b22ebc56b411be98e798b16cec7504e578ee125fb190194697604822865fc02a
+SHA512: cd3ff467c7dba26b49dd20082bb443a5f2310e4c8b640b9910088907858c7c361f6dc8d89229bb908a056ed0b3354a51f758ef0a712795d0c84fd528c2f6f1c4
+Description: Airaw 模块式 CarPlay 组件：时间、日期与天气（Open-Meteo 联网取天气）。全透明版。
+ 本版把组件自绘的那块深色半透明圆角底板改为透明，并停用自绘层里重复的时间/日期文字，
+ 文字只保留原本的时间/日期标签一套，不再叠加。安装脚本会检查设备上所有同名组件副本
+ 并一并替换，安装完成后自动重新加载 Airaw；替换明细写在 /var/mobile/zaka_cw.log。
+ arm64/arm64e，iOS 14+，rootless。安装后在 Airaw → 添加小部件 → 添加，选择“时间天气”。
+Name: CarPlay 小组件 (时间天气)
+Author: Axs
+
 Package: com.axs.screencore
 Architecture: iphoneos-arm64e
 Version: 1.0.6-1

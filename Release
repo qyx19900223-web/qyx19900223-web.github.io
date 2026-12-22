@@ -9,8 +9,8 @@ Description: vincent
 Support: https://qyx19900223-web.github.io/
 Icon: https://qyx19900223-web.github.io/CydiaIcon.png
 MD5Sum:
- fa6892add7d89f38e3d821e6ef97041a  126455 Packages
- 2d2c2645c707edcd6184da6add320ef3  51362 Packages.gz
+ 1f3dfc3f6be1e71a6414f98658b87e4e  127620 Packages
+ 0228019c7c44168a300aa2c3d43ea181  51943 Packages.gz
 SHA256:
- 466f3b87a220691e47f1f18037b6bd420fdcd666efc2a774159addb6c20458dc  126455 Packages
- 7b6e5a738fab630c1ef7bfa63763f4fc7e133826750d17157502c295d94eb5fc  51362 Packages.gz
+ c08ddf0b2adedb09bb44108138c3d2b07d1d4b15fb2f657b79f331b46c6ba05e  127620 Packages
+ a4134ebd9c78b49efc080c5bf36cc838bfbecb36796e5945c39dd1831c220624  51943 Packages.gz
